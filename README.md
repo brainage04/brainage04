@@ -4,7 +4,7 @@ I graduated from QUT Gardens Point with a Bachelor of Information Technology in 
 
 I mostly work on Minecraft mods in my free time. Here are some of the Minecraft mods I've made for Fabric + NeoForge 26.3:
 
-- [BrainageHUD](https://github.com/brainage04/BrainageHUD) – BrainageHUD is a client-side mod that adds useful heads-up display (HUD) elements, waypoints, enchant info tooling, and much more!
+- [BrainageHUD](https://github.com/brainage04/BrainageHUD) – BrainageHUD is a client-side mod that adds useful heads-up display (HUD) elements, waypoints, enchant info tooling, and much more! Sister mod of [ToggleSprint](https://github.com/brainage04/ToggleSprint).
 - [TextureAtlasGenerator](https://github.com/brainage04/TextureAtlasGenerator) – TextureAtlasGenerator exports vanilla and Hypixel SkyBlock item texture atlases.
 - [MagicCarpet](https://github.com/brainage04/MagicCarpet) – MagicCarpet is a client and server mod that adds three craftable, rideable flying carpets.
 - [IceSkates](https://github.com/brainage04/IceSkates) – IceSkates is a client and server mod that adds craftable Ice Skates, Roller Skates, and Ice/Packed Ice/Blue Ice Swords.
@@ -22,7 +22,7 @@ I mostly work on Minecraft mods in my free time. Here are some of the Minecraft 
 
 I've also made a few mods for older versions of Minecraft:
 
-- [ToggleSprint](https://github.com/brainage04/ToggleSprint) (Forge 1.8.9) – Toggle Sprint adds toggle sprint and sneak, HUD elements, waypoints and enchantment tools.
+- [ToggleSprint](https://github.com/brainage04/ToggleSprint) (Forge 1.8.9) – ToggleSprint is a client-side mod that adds toggle sprint, toggle sneak, useful heads-up display (HUD) elements, waypoints, enchant info tooling, and much more! Sister mod of [BrainageHUD](https://github.com/brainage04/BrainageHUD).
 - [AutoSleep](https://github.com/brainage04/AutoSleep) (Fabric 1.21.11) – AutoSleep walks you to the nearest bed and puts you to sleep when the game allows it.
 - [ActionAssist](https://github.com/brainage04/ActionAssist) (Fabric + NeoForge, 1.21.1 to 26.2) – Action Assist adds pebble and crop macros for the ATM10 To the Sky modpack.
 
@@ -46,7 +46,6 @@ Here are a few things I've made outside Minecraft:
 - [MaiDex](https://github.com/brainage04/MaiDex) – My Android app lets you look up maimai DX songs and charts offline, analyse your scores and find out how to unlock songs.
 - [GifStudio](https://github.com/brainage04/GifStudio) – You can crop and position an image or GIF over another GIF in your browser without uploading either file.
 - [SocialEmbedFixer](https://github.com/brainage04/SocialEmbedFixer) – My Revenge + Vencord plugin rewrites X/Twitter and Instagram links so Discord shows a preview.
-- [BakingCookingRecipes](https://github.com/brainage04/BakingCookingRecipes) – You can scale cookie and brownie recipes, compare substitutions and get a combined shopping list with estimated Woolworths prices.
 
 You can find my [other projects](https://brainage04.github.io/projects/) and socials on my [website](https://brainage04.github.io)!
 
