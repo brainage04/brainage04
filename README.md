@@ -10,7 +10,7 @@ I mostly work on Minecraft mods and datapacks in my free time. Here are some of 
 - [IceSkates](https://github.com/brainage04/IceSkates) – IceSkates is a client and server Fabric and NeoForge mod for Minecraft 26.3 that adds craftable Ice Skates, Roller Skates, and Ice/Packed Ice/Blue Ice Swords.
 - [VeinMiner](https://github.com/brainage04/VeinMiner) – Vein Miner is a server-side Fabric and NeoForge mod for Minecraft 26.3 that mines connected ore and tree blocks when a player breaks a block.
 - [Telekinesis](https://github.com/brainage04/Telekinesis) – Telekinesis is a server-side Fabric and NeoForge mod for Minecraft 26.3 that places drops and experience directly into a player's inventory and experience total.
-- [SmartTrades](https://github.com/brainage04/SmartTrades) – BetterVillagerTrades is a server-side Fabric and NeoForge mod for Minecraft 26.3 that improves villager trading without requiring modded clients.
+- [SmartTrades](https://github.com/brainage04/SmartTrades) – SmartTrades is a server-side Fabric and NeoForge mod for Minecraft 26.3 that improves villager trading without requiring modded clients.
 - [AcceleratedDamage](https://github.com/brainage04/AcceleratedDamage) – Accelerated Damage is a server-side Fabric and NeoForge mod for Minecraft 26.3 that exposes configurable accelerated combat and damage mechanics as gamerules.
 - [DimensionStructureVariants](https://github.com/brainage04/DimensionStructureVariants) – DimensionStructureVariants is a server-side Fabric and NeoForge mod for Minecraft 26.3 that adds natural cross-dimension variants of vanilla structures.
 - [FloodedEnd](https://github.com/brainage04/FloodedEnd) – FloodedEnd is a server-side Fabric and NeoForge mod for Minecraft 26.3 that puts the ocean back into the End.
@@ -22,9 +22,9 @@ I mostly work on Minecraft mods and datapacks in my free time. Here are some of 
 
 I've also made a few mods for older versions of Minecraft:
 
-- [ToggleSprint](https://github.com/brainage04/ToggleSprint) (Forge 1.8.9) – Toggle Sprint is a client-side Forge mod for Minecraft 1.8.9 that adds toggle sprint and toggle sneak, useful heads-up display (HUD) elements, waypoints and enchantment tools.
-- [AutoSleep](https://github.com/brainage04/AutoSleep) (Fabric 1.21.11) – AutoSleep is a client-side only Fabric mod for Minecraft 1.21.11 that puts you to sleep in the nearest bed whenever the game would let you sleep, walking you there if it is out of reach.
-- [ActionAssist](https://github.com/brainage04/ActionAssist) (Fabric + NeoForge, 1.21.1 to 26.2) – Action Assist is a client-side Fabric and NeoForge mod for Minecraft 1.21.1 to 26.2 with two hands-off macros built for ATM10 To the Sky, a pebble macro and a crop macro.
+- [ToggleSprint](https://github.com/brainage04/ToggleSprint) (Forge 1.8.9) – Toggle Sprint adds toggle sprint and sneak, HUD elements, waypoints and enchantment tools.
+- [AutoSleep](https://github.com/brainage04/AutoSleep) (Fabric 1.21.11) – AutoSleep walks you to the nearest bed and puts you to sleep when the game allows it.
+- [ActionAssist](https://github.com/brainage04/ActionAssist) (Fabric + NeoForge, 1.21.1 to 26.2) – Action Assist adds pebble and crop macros for the ATM10 To the Sky modpack.
 
 [ModernMinecraftModTemplate](https://github.com/brainage04/ModernMinecraftModTemplate) is my Minecraft modding template for Fabric + NeoForge mods for Minecraft 26.3:
 
